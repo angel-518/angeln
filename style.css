@@ -1,0 +1,83 @@
+/* Reseteo y Fondo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050505; /* Negro puro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Link que envuelve la tarjeta */
+.container-link {
+    text-decoration: none;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* La tarjeta centrada */
+.neon-card {
+    background-color: #111;
+    padding: 40px 20px;
+    border-radius: 25px;
+    border: 1px solid #222;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.9);
+    transition: transform 0.3s ease;
+}
+
+.neon-card:hover {
+    transform: scale(1.02);
+    border-color: #ff0000;
+}
+
+/* TÍTULO ROJO NEÓN */
+.neon-text {
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    text-shadow: 
+        0 0 7px #ff0000,
+        0 0 15px #ff0000,
+        0 0 30px #ff0000;
+}
+
+/* Imagen pequeña para evitar problemas de scroll */
+.image-box {
+    width: 140px;
+    margin: 0 auto 30px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #333;
+}
+
+.image-box img {
+    width: 100%;
+    display: block;
+}
+
+/* Texto inferior */
+.bottom-info p {
+    color: #555;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.neon-line {
+    width: 40px;
+    height: 2px;
+    background-color: #ff0000;
+    margin: 0 auto;
+    box-shadow: 0 0 10px #ff0000;
+}
